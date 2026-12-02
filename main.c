@@ -13,5 +13,7 @@ else
 }
 int fo(int xa)
 {
+    // staticで静的変数に変更
     static int un=0;un+=xa;return un;
+    // 1から10内であれば1から入力された2倍の数が蓄積されていく
 }
